@@ -1,0 +1,182 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+}
+nav{
+    
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+    width: 1044px;
+    margin: auto;
+    height: 50px;
+    padding: 26px;
+}
+
+.btn-primary{
+    background-color: #4e47ff;
+    font-weight: bold;
+    color: white;
+    padding: 18px 35px;
+    border-radius: 10px;
+}
+.btn-primary:hover {
+  background-color: pink;
+}
+.nav-title{
+    width: 99px;
+    height: 51px;
+    color: #4e47ff;
+    font-weight: bold;
+}
+ .focus-button{
+    width: 102px;
+    height: 24px;
+    background-color: #4e47ff;
+    color: white;
+    border-radius: 10px;
+
+ }
+  .focus-button:hover {
+   background-color: pink;
+  }
+ .nav-middle{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    background-image: url('../assinement-1/Assets/Hero-bg.png');
+    padding: 30px;
+    
+ }
+ section {
+    
+    width: 1140px;
+    height: 328px;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+ }
+   .productive{
+    background-color: #4e47ff1a;
+    margin: 32px 0;
+    width: 1140px;
+    
+
+    
+   }
+   .abcd{
+    display: column;
+   }
+
+    section div button{
+    width: 157px;
+    height: 24px;
+    background-color: #4e47ff;
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+ } 
+   .button:hover {
+    background-color: pink;
+   }
+ .and{
+  color: #b3b3b3
+ }
+ .otp{
+  color: #757575
+ }
+ .users{
+  background-color: #f5f8ff;
+ }
+  .parent-div{
+    
+    max-width: 1280px;
+    margin: 30px auto;
+    font-size: 20px;
+    display: flex;
+    gap: 24px;
+    
+    padding: 24px 0;
+  }
+   .child-div{
+    
+    height: 243px;
+    width: 367px;
+   background-color: #ffffff
+    
+    
+   }
+
+   footer{
+    padding: 130px 230px;
+    display: flex;
+    gap: 233px;
+    background-color: #f5f8ff;
+    
+   }
+   
+    
+   
+  .form{
+    width: 497;
+  }
+
+   footer input[type="text"]{
+    height: 70px;
+    background-color: #ffffff;
+    width: 497px;
+    display: block;
+    padding: 20px 0px;
+    margin-bottom: 19px;
+    border: none;
+   } 
+
+   main{
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 200px;
+
+   }
+   .about-titles{
+    display: flex;
+    justify-content: space-around;
+   }
+   .about-title{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    width: 50%;
+    margin: 0 auto;
+    padding: 10px;
+   }
+   .btn-custom {
+  width: 497px;
+  height: 62px;
+  background-color: #4e47ff;
+  color: white;
+  border-radius: 10px;
+  transition: color 0.2s;
+}
+
+.btn-custom:hover {
+ background-color:  pink;
+}
+
+  
+
+
+    
+    
+   
+
+    
+   
+   
